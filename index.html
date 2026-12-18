@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My CI/CD Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #60a5fa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 650px;
+            line-height: 1.7;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 8px;
+            background: white;
+            color: #1d4ed8;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #dbeafe;
+        }
+
+        .section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 230px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .status {
+            display: inline-block;
+            background: #dcfce7;
+            color: #15803d;
+            padding: 10px 18px;
+            border-radius: 20px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My DevOps Project</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#technology">Technologies</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <h1>Welcome to My Website!</h1>
+
+        <p>
+            This website is automatically deployed using a
+            CI/CD pipeline built with GitHub, Jenkins and
+            Microsoft Azure Virtual Machines.
+        </p>
+
+        <div class="status">
+            ● Website Deployment Active
+        </div>
+
+        <button onclick="testWebsite()">
+            Test Website
+        </button>
+
+    </section>
+
+    <section class="section" id="about">
+
+        <h2>About This Project</h2>
+
+        <p>
+            This project demonstrates automated website deployment.
+            Whenever new code is pushed to GitHub, Jenkins detects
+            the changes, pulls the latest version and deploys it
+            to an Azure Virtual Machine.
+        </p>
+
+    </section>
+
+    <section class="section" id="technology">
+
+        <h2>Technologies Used</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>GitHub</h3>
+                <p>Stores and manages website source code.</p>
+            </div>
+
+            <div class="card">
+                <h3>Jenkins</h3>
+                <p>Automates the CI/CD deployment pipeline.</p>
+            </div>
+
+            <div class="card">
+                <h3>Azure VM</h3>
+                <p>Hosts the website on a cloud server.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nginx</h3>
+                <p>Serves the website to visitors.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>My CI/CD Project | GitHub + Jenkins + Azure</p>
+        <p>Automated Deployment Demonstration</p>
+    </footer>
+
+    <script>
+        function testWebsite() {
+            alert("Success! Your website is working properly.");
+        }
+    </script>
+
+</body>
+</html>
